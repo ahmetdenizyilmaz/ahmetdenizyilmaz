@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 176" width="860" height="176" role="img" aria-labelledby="header-title-dark">
+  <title id="header-title-dark">Ahmet Deniz YILMAZ - Embedded Software Developer &amp; AI Engineer</title>
+  <rect x="0.5" y="0.5" width="859" height="175" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Minimal engineering dot matrix (right) -->
+  <g fill="#30363d">
+    <circle cx="644" cy="40" r="1.2"/>
+    <circle cx="668" cy="40" r="1.2"/>
+    <circle cx="692" cy="40" r="1.2"/>
+    <circle cx="716" cy="40" r="1.2"/>
+    <circle cx="740" cy="40" r="1.2"/>
+    <circle cx="764" cy="40" r="1.2"/>
+    <circle cx="788" cy="40" r="1.2"/>
+    <circle cx="812" cy="40" r="1.2"/>
+
+    <circle cx="644" cy="64" r="1.2"/>
+    <circle cx="668" cy="64" r="1.2"/>
+    <circle cx="692" cy="64" r="1.2"/>
+    <circle cx="716" cy="64" r="1.2"/>
+    <circle cx="740" cy="64" r="1.2"/>
+    <circle cx="764" cy="64" r="1.2"/>
+    <circle cx="788" cy="64" r="1.2"/>
+    <circle cx="812" cy="64" r="1.2"/>
+
+    <circle cx="644" cy="88" r="1.2"/>
+    <circle cx="668" cy="88" r="1.2"/>
+    <circle cx="692" cy="88" r="1.2"/>
+    <circle cx="716" cy="88" r="1.2"/>
+    <circle cx="740" cy="88" r="1.2"/>
+    <circle cx="764" cy="88" r="1.2"/>
+    <circle cx="788" cy="88" r="1.2"/>
+    <circle cx="812" cy="88" r="1.2"/>
+
+    <circle cx="644" cy="112" r="1.2"/>
+    <circle cx="668" cy="112" r="1.2"/>
+    <circle cx="692" cy="112" r="1.2"/>
+    <circle cx="716" cy="112" r="1.2"/>
+    <circle cx="740" cy="112" r="1.2"/>
+    <circle cx="764" cy="112" r="1.2"/>
+    <circle cx="788" cy="112" r="1.2"/>
+    <circle cx="812" cy="112" r="1.2"/>
+
+    <circle cx="644" cy="136" r="1.2"/>
+    <circle cx="668" cy="136" r="1.2"/>
+    <circle cx="692" cy="136" r="1.2"/>
+    <circle cx="716" cy="136" r="1.2"/>
+    <circle cx="740" cy="136" r="1.2"/>
+    <circle cx="764" cy="136" r="1.2"/>
+    <circle cx="788" cy="136" r="1.2"/>
+    <circle cx="812" cy="136" r="1.2"/>
+  </g>
+
+  <!-- Minimal hairline signal-to-node circuit trace -->
+  <path d="M 644 108 L 660 108 L 660 72 L 680 72 L 680 104 L 700 104 L 700 88 L 728 88" fill="none" stroke="#58a6ff" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 728 88 L 752 64 L 800 64" fill="none" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 728 88 L 800 88" fill="none" stroke="#58a6ff" stroke-opacity="0.7" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M 728 88 L 752 112 L 800 112" fill="none" stroke="#3fb950" stroke-opacity="0.4" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <circle cx="644" cy="108" r="2.5" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.65" stroke-width="1.3"/>
+  <circle cx="728" cy="88" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5"/>
+  <circle cx="800" cy="64" r="3" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.75" stroke-width="1.4"/>
+  <circle cx="800" cy="88" r="3.5" fill="#58a6ff"/>
+  <circle cx="800" cy="112" r="3" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.85" stroke-width="1.4"/>
+
+  <!-- Minimalist typographic header -->
+  <text x="36" y="46" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.4">EMBEDDED SOFTWARE DEVELOPER  &#183;  AI ENGINEER</text>
+  <text x="36" y="88" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="-0.5">Ahmet Deniz YILMAZ</text>
+  <rect x="36" y="106" width="44" height="2" rx="1" fill="#58a6ff"/>
+  <text x="36" y="136" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Firmware, FPGA &amp; silicon down to the metal &#8212; AI agents &amp; native tools up to the desktop.</text>
+</svg>
