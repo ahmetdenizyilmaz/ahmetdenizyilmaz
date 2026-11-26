@@ -1,70 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 176" width="860" height="176" role="img" aria-labelledby="header-title-light">
-  <title id="header-title-light">Ahmet Deniz YILMAZ - Embedded Software Developer &amp; AI Engineer</title>
-  <rect x="0.5" y="0.5" width="859" height="175" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220" role="img" aria-labelledby="hero-title-light">
+  <title id="hero-title-light">Ahmet Deniz YILMAZ - Embedded Software Developer &amp; AI Engineer</title>
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="top-accent-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4C6EF5"/>
+      <stop offset="48%" stop-color="#E8B04B"/>
+      <stop offset="100%" stop-color="#4C6EF5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bar-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4C6EF5"/>
+      <stop offset="100%" stop-color="#E8B04B"/>
+    </linearGradient>
+  </defs>
 
-  <!-- Minimal engineering dot matrix (right) -->
-  <g fill="#d0d7de">
-    <circle cx="644" cy="40" r="1.2"/>
-    <circle cx="668" cy="40" r="1.2"/>
-    <circle cx="692" cy="40" r="1.2"/>
-    <circle cx="716" cy="40" r="1.2"/>
-    <circle cx="740" cy="40" r="1.2"/>
-    <circle cx="764" cy="40" r="1.2"/>
-    <circle cx="788" cy="40" r="1.2"/>
-    <circle cx="812" cy="40" r="1.2"/>
+  <rect x="0.5" y="0.5" width="919" height="219" rx="12" fill="url(#bg-light)" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="18" y="1" width="520" height="2" rx="1" fill="url(#top-accent-light)" opacity="0.9"/>
 
-    <circle cx="644" cy="64" r="1.2"/>
-    <circle cx="668" cy="64" r="1.2"/>
-    <circle cx="692" cy="64" r="1.2"/>
-    <circle cx="716" cy="64" r="1.2"/>
-    <circle cx="740" cy="64" r="1.2"/>
-    <circle cx="764" cy="64" r="1.2"/>
-    <circle cx="788" cy="64" r="1.2"/>
-    <circle cx="812" cy="64" r="1.2"/>
-
-    <circle cx="644" cy="88" r="1.2"/>
-    <circle cx="668" cy="88" r="1.2"/>
-    <circle cx="692" cy="88" r="1.2"/>
-    <circle cx="716" cy="88" r="1.2"/>
-    <circle cx="740" cy="88" r="1.2"/>
-    <circle cx="764" cy="88" r="1.2"/>
-    <circle cx="788" cy="88" r="1.2"/>
-    <circle cx="812" cy="88" r="1.2"/>
-
-    <circle cx="644" cy="112" r="1.2"/>
-    <circle cx="668" cy="112" r="1.2"/>
-    <circle cx="692" cy="112" r="1.2"/>
-    <circle cx="716" cy="112" r="1.2"/>
-    <circle cx="740" cy="112" r="1.2"/>
-    <circle cx="764" cy="112" r="1.2"/>
-    <circle cx="788" cy="112" r="1.2"/>
-    <circle cx="812" cy="112" r="1.2"/>
-
-    <circle cx="644" cy="136" r="1.2"/>
-    <circle cx="668" cy="136" r="1.2"/>
-    <circle cx="692" cy="136" r="1.2"/>
-    <circle cx="716" cy="136" r="1.2"/>
-    <circle cx="740" cy="136" r="1.2"/>
-    <circle cx="764" cy="136" r="1.2"/>
-    <circle cx="788" cy="136" r="1.2"/>
-    <circle cx="812" cy="136" r="1.2"/>
+  <!-- Subtle right-side coordinate grid (x=652..876) -->
+  <g fill="#d0d7de" opacity="0.9">
+    <circle cx="652" cy="44" r="1.2"/><circle cx="680" cy="44" r="1.2"/><circle cx="708" cy="44" r="1.2"/><circle cx="736" cy="44" r="1.2"/><circle cx="764" cy="44" r="1.2"/><circle cx="792" cy="44" r="1.2"/><circle cx="820" cy="44" r="1.2"/><circle cx="848" cy="44" r="1.2"/><circle cx="876" cy="44" r="1.2"/>
+    <circle cx="652" cy="72" r="1.2"/><circle cx="680" cy="72" r="1.2"/><circle cx="708" cy="72" r="1.2"/><circle cx="736" cy="72" r="1.2"/><circle cx="764" cy="72" r="1.2"/><circle cx="792" cy="72" r="1.2"/><circle cx="820" cy="72" r="1.2"/><circle cx="848" cy="72" r="1.2"/><circle cx="876" cy="72" r="1.2"/>
+    <circle cx="652" cy="100" r="1.2"/><circle cx="680" cy="100" r="1.2"/><circle cx="708" cy="100" r="1.2"/><circle cx="736" cy="100" r="1.2"/><circle cx="764" cy="100" r="1.2"/><circle cx="792" cy="100" r="1.2"/><circle cx="820" cy="100" r="1.2"/><circle cx="848" cy="100" r="1.2"/><circle cx="876" cy="100" r="1.2"/>
+    <circle cx="652" cy="128" r="1.2"/><circle cx="680" cy="128" r="1.2"/><circle cx="708" cy="128" r="1.2"/><circle cx="736" cy="128" r="1.2"/><circle cx="764" cy="128" r="1.2"/><circle cx="792" cy="128" r="1.2"/><circle cx="820" cy="128" r="1.2"/><circle cx="848" cy="128" r="1.2"/><circle cx="876" cy="128" r="1.2"/>
+    <circle cx="652" cy="156" r="1.2"/><circle cx="680" cy="156" r="1.2"/><circle cx="708" cy="156" r="1.2"/><circle cx="736" cy="156" r="1.2"/><circle cx="764" cy="156" r="1.2"/><circle cx="792" cy="156" r="1.2"/><circle cx="820" cy="156" r="1.2"/><circle cx="848" cy="156" r="1.2"/><circle cx="876" cy="156" r="1.2"/>
+    <circle cx="652" cy="184" r="1.2"/><circle cx="680" cy="184" r="1.2"/><circle cx="708" cy="184" r="1.2"/><circle cx="736" cy="184" r="1.2"/><circle cx="764" cy="184" r="1.2"/><circle cx="792" cy="184" r="1.2"/><circle cx="820" cy="184" r="1.2"/><circle cx="848" cy="184" r="1.2"/><circle cx="876" cy="184" r="1.2"/>
   </g>
 
-  <!-- Minimal hairline signal-to-node circuit trace -->
-  <path d="M 644 108 L 660 108 L 660 72 L 680 72 L 680 104 L 700 104 L 700 88 L 728 88" fill="none" stroke="#0969da" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 728 88 L 752 64 L 800 64" fill="none" stroke="#0969da" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 728 88 L 800 88" fill="none" stroke="#0969da" stroke-opacity="0.7" stroke-width="1.4" stroke-linecap="round"/>
-  <path d="M 728 88 L 752 112 L 800 112" fill="none" stroke="#1a7f37" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Subtle frame guide & oscilloscope-to-topology circuit -->
+  <line x1="652" y1="100" x2="876" y2="100" stroke="#d0d7de" stroke-width="1" stroke-dasharray="2 4" opacity="0.8"/>
+  <path d="M 652 132 L 672 132 L 672 80 L 696 80 L 696 122 L 718 122 L 718 100 L 752 100" fill="none" stroke="#c8891b" stroke-opacity="0.78" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 752 100 L 792 60 L 854 60" fill="none" stroke="#c8891b" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 752 100 L 854 100" fill="none" stroke="#4C6EF5" stroke-opacity="0.85" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 752 100 L 792 142 L 854 142" fill="none" stroke="#1a7f37" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <circle cx="644" cy="108" r="2.5" fill="#ffffff" stroke="#0969da" stroke-opacity="0.65" stroke-width="1.3"/>
-  <circle cx="728" cy="88" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
-  <circle cx="800" cy="64" r="3" fill="#ffffff" stroke="#0969da" stroke-opacity="0.75" stroke-width="1.4"/>
-  <circle cx="800" cy="88" r="3.5" fill="#0969da"/>
-  <circle cx="800" cy="112" r="3" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.85" stroke-width="1.4"/>
+  <!-- Translucent node halos & terminals -->
+  <circle cx="652" cy="132" r="3" fill="#ffffff" stroke="#c8891b" stroke-width="1.4"/>
+  <circle cx="752" cy="100" r="8" fill="#4C6EF5" fill-opacity="0.12"/>
+  <circle cx="752" cy="100" r="4" fill="#ffffff" stroke="#4C6EF5" stroke-width="1.6"/>
+  <circle cx="854" cy="60" r="7" fill="#E8B04B" fill-opacity="0.18"/>
+  <circle cx="854" cy="60" r="3.5" fill="#ffffff" stroke="#c8891b" stroke-width="1.5"/>
+  <circle cx="854" cy="100" r="8" fill="#4C6EF5" fill-opacity="0.15"/>
+  <circle cx="854" cy="100" r="4" fill="#4C6EF5"/>
+  <circle cx="854" cy="142" r="7" fill="#3FB950" fill-opacity="0.15"/>
+  <circle cx="854" cy="142" r="3.5" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5"/>
 
-  <!-- Minimalist typographic header -->
-  <text x="36" y="46" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.4">EMBEDDED SOFTWARE DEVELOPER  &#183;  AI ENGINEER</text>
-  <text x="36" y="88" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="-0.5">Ahmet Deniz YILMAZ</text>
-  <rect x="36" y="106" width="44" height="2" rx="1" fill="#0969da"/>
-  <text x="36" y="136" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Firmware, FPGA &amp; silicon down to the metal &#8212; AI agents &amp; native tools up to the desktop.</text>
+  <!-- Left typography (bounded <= 610px) -->
+  <text x="40" y="52" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.4">EMBEDDED SOFTWARE DEVELOPER  &#183;  AI ENGINEER</text>
+  <text x="40" y="96" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="-0.6">Ahmet Deniz YILMAZ</text>
+  <rect x="40" y="114" width="52" height="2" rx="1" fill="url(#bar-light)"/>
+  <text x="40" y="142" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Bare-metal firmware, ESP8266 &amp; FPGA &#8212; multi-agent desktop workspaces &amp; real-time DSP.</text>
+
+  <!-- Bottom 3-domain micro legend -->
+  <circle cx="44" cy="176" r="3.5" fill="#E8B04B"/>
+  <text x="55" y="180" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Embedded &amp; Silicon</text>
+
+  <circle cx="198" cy="176" r="3.5" fill="#4C6EF5"/>
+  <text x="209" y="180" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">AI Agents &amp; MCP</text>
+
+  <circle cx="340" cy="176" r="3.5" fill="#3FB950"/>
+  <text x="351" y="180" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Native Rust &amp; DSP</text>
 </svg>
